@@ -26,9 +26,9 @@
     "study_cohort": "true = part of the published 50-gateway August 2026 study; false = additional gateway in the living dataset"
   },
   "counts": {
-    "total": 96,
+    "total": 97,
     "study_cohort": 50,
-    "additional": 46
+    "additional": 47
   },
   "summary": {
     "study_cohort": {
@@ -51,23 +51,23 @@
       "verified": 43
     },
     "full_dataset": {
-      "n": 96,
+      "n": 97,
       "custodial": 61,
-      "non_custodial": 24,
+      "non_custodial": 25,
       "self_hosted": 6,
       "hybrid": 5,
-      "pct_custodial": 64,
-      "pct_non_custodial": 25,
+      "pct_custodial": 63,
+      "pct_non_custodial": 26,
       "kyc_required": 55,
       "kyc_optional": 10,
-      "kyc_none": 31,
+      "kyc_none": 32,
       "pct_kyc_required": 57,
-      "median_fee_pct": 1.0,
-      "zero_platform_fee": 21,
+      "median_fee_pct": 1,
+      "zero_platform_fee": 22,
       "fiat_settlement": 62,
-      "pct_fiat_settlement": 65,
+      "pct_fiat_settlement": 64,
       "lightning": 20,
-      "verified": 62
+      "verified": 63
     }
   },
   "gateways": [
@@ -1605,6 +1605,22 @@
       "notable": "Runs inside the merchant's own app and pays the merchant's wallet over Lightning through a receive-only NWC code",
       "verified": true,
       "source_url": "https://openreceive.org/",
+      "study_cohort": false
+    },
+    {
+      "name": "TLY Pay",
+      "url": "https://tlypay.com",
+      "fee_pct": 0,
+      "fee_note": "Flat plans ($0 Free, $49/mo Business, Enterprise); no % of sales; network fees separate.",
+      "custody": "non-custodial",
+      "kyc": "none",
+      "coins": 5,
+      "settlement_fiat": false,
+      "lightning": false,
+      "founded": 2026,
+      "notable": "Payments go straight to merchant wallets on 9 networks, with 9 store plugins and an API.",
+      "verified": true,
+      "source_url": "https://tlypay.com/pricing/",
       "study_cohort": false
     }
   ]
