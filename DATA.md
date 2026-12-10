@@ -1,6 +1,6 @@
 # Crypto Payment Gateways 2026: full table
 
-96 gateways, v1.5.0, updated 2026-11-18. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution: [Shieldz](https://shieldz.cash). Canonical write-up: https://shieldz.cash/blog/custody-gap-crypto-payment-gateways
+97 gateways, v1.5.0, updated 2026-11-18. License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution: [Shieldz](https://shieldz.cash). Canonical write-up: https://shieldz.cash/blog/custody-gap-crypto-payment-gateways
 
 An asterisk on the fee marks rows where the fee could not be confirmed on an official pricing page (`verified=false`). `study` marks the 50-gateway cohort of the published August 2026 study.
 
@@ -26,6 +26,7 @@ An asterisk on the fee marks rows where the fee could not be confirmed on an off
 | [Shieldz](https://shieldz.cash) | 0 | non-custodial | none | 20 | no | no | 2026 | yes | Non-custodial, $0 fee, no KYC; pay any coin, settle in one |
 | [Solana Pay](https://solanapay.com) | 0 | non-custodial | none | 2 | no | no | 2022 | yes | Open-source direct merchant payment protocol; docs moved to solana.com, solanapay.com not resolving at the Nov 2026 check |
 | [Strike Business](https://strike.me/business/) | 0\* | custodial | required | 2 | yes | yes | 2020 | yes | Lightning payments pioneer |
+| [TLY Pay](https://tlypay.com) | 0 | non-custodial | none | 9 | no | no | 2026 | no | Payments go straight to merchant wallets on 9 networks, with 9 store plugins and an API. |
 | [Zaprite](https://zaprite.com) | 0 | non-custodial | none | 2 | yes | yes | 2018 | yes | Bitcoin invoicing that connects your own wallets |
 | [CCPayment](https://ccpayment.com) | 0.2\* | custodial | optional | 900 | no | no | 2022 | no | FinCEN-registered MSB; 900+ tokens across 100+ chains |
 | [XAIGATE](https://www.xaigate.com) | 0.2\* | non-custodial | none | 50 | yes | no | 2023 | no | Very low fee; WooCommerce/PrestaShop plugins; site refused connections at the Oct and Nov 2026 checks; its terms describe a custodial settlement account despite the non-custodial claim |
