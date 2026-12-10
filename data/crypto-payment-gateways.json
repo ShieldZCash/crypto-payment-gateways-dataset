@@ -1614,7 +1614,7 @@
       "fee_note": "Flat plans ($0 Free, $49/mo Business, Enterprise); no % of sales; network fees separate.",
       "custody": "non-custodial",
       "kyc": "none",
-      "coins": 9,
+      "coins": 5,
       "settlement_fiat": false,
       "lightning": false,
       "founded": 2026,
